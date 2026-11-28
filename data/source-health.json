@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:11:36.060785+01:00",
+  "updatedAt": "2026-11-28T23:47:14.046900+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -9,11 +9,11 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 9,
           "recordsParsed": 9,
-          "recordsRejectedByDate": 2,
+          "recordsRejectedByDate": 4,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 7,
+          "acceptedRecords": 5,
           "failureMessage": null
         },
         {
@@ -122,7 +122,7 @@
         }
       ],
       "rejections": {
-        "date": 66,
+        "date": 68,
         "location": 0,
         "radius": 0,
         "duplicate": 7

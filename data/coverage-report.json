@@ -1,13 +1,12 @@
 {
-  "generatedAt": "2026-11-28T15:11:36.060785+01:00",
+  "generatedAt": "2026-11-28T23:47:14.046900+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 63,
-      "distinctEventSeries": 63,
+      "totalFutureDateRecords": 61,
+      "distinctEventSeries": 61,
       "representedTowns": [
         "Legnano",
         "Milano",
-        "Paderno Dugnano",
         "Rho"
       ],
       "representedCategories": [
@@ -28,7 +27,7 @@
         "official"
       ],
       "acceptedRecordsBySource": {
-        "Cheventi Milano": 7,
+        "Cheventi Milano": 5,
         "Cheventi Rho": 0,
         "LegnanoNews": 0,
         "Comune di Rho": 48,
@@ -54,7 +53,7 @@
       "eventsExpiringNext7Days": 9,
       "comparisonWithPreviousSuccessfulRefresh": {
         "previousCount": 63,
-        "change": 0
+        "change": -2
       },
       "warnings": []
     },
