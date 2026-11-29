@@ -9,38 +9,9 @@
     "horizonDays": 90,
     "defaultLanguage": "it"
   },
-  "updatedAt": "2026-11-28T23:47:14.046900+01:00",
-  "eventCount": 61,
+  "updatedAt": "2026-11-29T15:14:42.998264+01:00",
+  "eventCount": 56,
   "events": [
-    {
-      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "start": "2026-11-29T00:00:00+01:00",
-      "end": null,
-      "venue": "Legnano",
-      "address": "",
-      "city": "Legnano",
-      "latitude": 45.5942,
-      "longitude": 8.9173,
-      "distanceKm": 5.0,
-      "category": "music",
-      "categoryLabel": "Musica",
-      "description": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz Menù Home Territori Canali Tempo Libero Necrologie News24 Cerca Meteo Materia Accedi Abbonati Territori Prima Pagina Varese Laghi Gallarate/Malpensa Busto Arsizio/Altomilanese Saronno/Tradate Lombardia Canton Ticino Italia/Mondo Tutti i comuni +VareseNews Canali Bambini Cinema Cultura Sport Econews Economia Lavoro Life Musica Politica Salute Scienza e Tecnologia Scuola Università Turismo Articoli Necrologie Tempo Libero Home Eventi di Oggi Eventi di Domani Eventi del Weekend Bambini Incontri Materia Mostre Natale Negozi, Locali e Ristoranti Sagre, Fiere e Feste Spettacoli Sport Turismo, Gite ed Escursioni Organizzatori Location Segnala Evento Multimedia Gallerie Fotografiche WebTV Live Foto del giorno Podcast Comunità Home Eventi Lettere",
-      "free": null,
-      "priceText": "",
-      "bookingUrl": "https://www.varesenews.it/2026/06/doppia-serata-con-jazzaltro-a-busto-arsizio-e-san-giorgio-su-legnano-arrivano-i-grandi-nomi-del-jazz/2620408/",
-      "sourceName": "VareseNews – JAZZaltro",
-      "sourceUrl": "https://www.varesenews.it/2026/06/doppia-serata-con-jazzaltro-a-busto-arsizio-e-san-giorgio-su-legnano-arrivano-i-grandi-nomi-del-jazz/2620408/",
-      "sourceType": "local_media",
-      "confidence": "Confermato",
-      "organiser": "",
-      "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
-      "areaId": "parabiago",
-      "locationPrecision": "town",
-      "rankingScore": 65.0,
-      "recurringSeriesId": null,
-      "id": "b2058fefdbc73794"
-    },
     {
       "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
       "start": "2026-12-11T00:00:00+01:00",
@@ -63,7 +34,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 65.0,
@@ -92,7 +63,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 65.0,
@@ -121,7 +92,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -150,41 +121,12 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
       "recurringSeriesId": null,
       "id": "f70aa73f54b0bd0e"
-    },
-    {
-      "title": "La Bohème Opera in quattro quadri",
-      "start": "2026-11-28T01:00:00+01:00",
-      "end": "2026-11-29T01:00:00+01:00",
-      "venue": "Rho",
-      "address": "",
-      "city": "Rho",
-      "latitude": 45.5253,
-      "longitude": 9.0404,
-      "distanceKm": 8.0,
-      "category": "music",
-      "categoryLabel": "Musica",
-      "description": "<div>Teatro civico Roberto de Silva - piazza Jannacci 1</div><div><b>28 novembre alle ore 20,30<br>29 novembre&nbsp; alle ore 15,30 </b><br></div><div><br></div><div><span>Libretto di G. Giacosa e L. Illica</span></div><div>Musica di Giacomo Puccini<br>una produzione Lirica Tamagno<br></div><div><br></div><div>Capolavoro tra i più amati del repertorio operistico, La Bohème racconta la giovinezza, l’amore e la fragilità dei sogni attraverso la vita di un gruppo di giovani artisti nella Parigi di fine Ottocento. <br>In una soffitta fredda ma piena di speranze, il poeta Rodolfo incontra Mimì, giovane ricamatrice dal carattere dolce e riservato: tra loro nasce un amore immediato e struggente, illuminato dalla leggerezza <br>degli amici, dalle feste del Quartiere Latino e dall’energia della vita bohémien.<br>Ma dietro la gioia e la passione si nasconde il destino più doloroso: la malattia di ",
-      "free": null,
-      "priceText": "",
-      "bookingUrl": "https://www.comune.rho.mi.it/it-it/vivere-il-comune/eventi/la-boheme-opera-in-quattro-quadri-133100-1-28550c0c3ceee25cd2e4f6b9a39c0eb7",
-      "sourceName": "Comune di Rho",
-      "sourceUrl": "https://www.comune.rho.mi.it/it-it/vivere-il-comune/eventi/la-boheme-opera-in-quattro-quadri-133100-1-28550c0c3ceee25cd2e4f6b9a39c0eb7",
-      "sourceType": "official",
-      "confidence": "Confermato",
-      "organiser": "",
-      "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
-      "areaId": "parabiago",
-      "locationPrecision": "town",
-      "rankingScore": 62.0,
-      "recurringSeriesId": null,
-      "id": "5ae9868143e0fa3a"
     },
     {
       "title": "\"Dove si posa la Luce\" mostra di Marianna Procopio",
@@ -208,7 +150,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -237,7 +179,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -266,7 +208,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -295,7 +237,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -324,7 +266,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -353,7 +295,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -382,7 +324,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -411,7 +353,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -440,7 +382,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -469,7 +411,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -498,7 +440,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -527,7 +469,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -556,7 +498,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -585,7 +527,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -614,7 +556,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -643,7 +585,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -672,7 +614,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -701,7 +643,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -730,7 +672,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -759,7 +701,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 62.0,
@@ -788,7 +730,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 54.0,
@@ -817,7 +759,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 54.0,
@@ -846,7 +788,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 54.0,
@@ -875,7 +817,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 54.0,
@@ -904,7 +846,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 54.0,
@@ -933,7 +875,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 54.0,
@@ -962,7 +904,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 54.0,
@@ -991,7 +933,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 54.0,
@@ -1020,7 +962,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 54.0,
@@ -1049,7 +991,7 @@
       "confidence": "Probabile",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 53.0,
@@ -1078,41 +1020,12 @@
       "confidence": "Probabile",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 53.0,
       "recurringSeriesId": null,
       "id": "99aa9d7ef30a6044"
-    },
-    {
-      "title": "Natale 2026 con ArtePanettone",
-      "start": "2026-11-28T01:00:00+01:00",
-      "end": "2026-11-29T01:00:00+01:00",
-      "venue": "Rho",
-      "address": "",
-      "city": "Rho",
-      "latitude": 45.5253,
-      "longitude": 9.0404,
-      "distanceKm": 8.0,
-      "category": "workshops",
-      "categoryLabel": "Workshop",
-      "description": "<div><br>Il 28 e 29 novembre, la&nbsp; Sala Colonne e Sala del Filatoio di Villa Burba, in corso Europa 293, accoglieranno la tradizionale mostra vendita ArtePanettone con protagonisti i mastri pasticceri del territorio: ingresso libero e degustazioni gratuite dalle ore 10.00 alle 19.00 per le due giornate.<br></div>",
-      "free": null,
-      "priceText": "",
-      "bookingUrl": "https://www.comune.rho.mi.it/it-it/vivere-il-comune/eventi/natale-2026-con-artepanettone-133689-1-561a71334d618148275b6b2daf573e44",
-      "sourceName": "Comune di Rho",
-      "sourceUrl": "https://www.comune.rho.mi.it/it-it/vivere-il-comune/eventi/natale-2026-con-artepanettone-133689-1-561a71334d618148275b6b2daf573e44",
-      "sourceType": "official",
-      "confidence": "Confermato",
-      "organiser": "",
-      "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
-      "areaId": "parabiago",
-      "locationPrecision": "town",
-      "rankingScore": 50.0,
-      "recurringSeriesId": null,
-      "id": "9f43b665f6bb3f02"
     },
     {
       "title": "Natale 2026 - Mercatino di Natale presso l’Official Point",
@@ -1136,7 +1049,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 50.0,
@@ -1165,41 +1078,12 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 50.0,
       "recurringSeriesId": null,
       "id": "3a48bea068e66a8d"
-    },
-    {
-      "title": "Natale 2026 Si inaugura la pista di pattinaggio",
-      "start": "2026-11-29T01:00:00+01:00",
-      "end": "2026-11-29T01:00:00+01:00",
-      "venue": "Rho",
-      "address": "",
-      "city": "Rho",
-      "latitude": 45.5253,
-      "longitude": 9.0404,
-      "distanceKm": 8.0,
-      "category": "other",
-      "categoryLabel": "Altro",
-      "description": "<div>Da sabato 28 novembre 2026 a domenica 10 gennaio 2027<b><br>Villaggio di Natale: pista di pattinaggio e giostre per bambini</b><br><br>Domenica 29 novembre dalle ore 10:30<b><br>Momento inaugurale della pista di pattinaggio</b><br><br>Dalle ore 11:00<b><br>Esibizione atlete Icelab Assago</b><br></div>",
-      "free": null,
-      "priceText": "",
-      "bookingUrl": "https://www.comune.rho.mi.it/it-it/vivere-il-comune/eventi/natale-2026-si-inaugura-la-pista-di-pattinaggio-133682-1-42660906fb9d3036a641f17f437daf49",
-      "sourceName": "Comune di Rho",
-      "sourceUrl": "https://www.comune.rho.mi.it/it-it/vivere-il-comune/eventi/natale-2026-si-inaugura-la-pista-di-pattinaggio-133682-1-42660906fb9d3036a641f17f437daf49",
-      "sourceType": "official",
-      "confidence": "Confermato",
-      "organiser": "",
-      "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
-      "areaId": "parabiago",
-      "locationPrecision": "town",
-      "rankingScore": 50.0,
-      "recurringSeriesId": null,
-      "id": "7b4433243fb80bee"
     },
     {
       "title": "Natale 2026. La Magia della carta: presepi in mostra",
@@ -1223,7 +1107,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 50.0,
@@ -1252,7 +1136,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 50.0,
@@ -1281,7 +1165,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 50.0,
@@ -1310,7 +1194,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 50.0,
@@ -1339,7 +1223,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 50.0,
@@ -1368,7 +1252,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 50.0,
@@ -1397,7 +1281,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 50.0,
@@ -1426,12 +1310,41 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 50.0,
       "recurringSeriesId": null,
       "id": "098525b89a03f07a"
+    },
+    {
+      "title": "Classici a colazione - Gruppo di lettura Classici",
+      "start": "2027-02-27T01:00:00+01:00",
+      "end": "2027-02-27T01:00:00+01:00",
+      "venue": "Rho",
+      "address": "",
+      "city": "Rho",
+      "latitude": 45.5253,
+      "longitude": 9.0404,
+      "distanceKm": 8.0,
+      "category": "other",
+      "categoryLabel": "Altro",
+      "description": "<div><b>La vita agra</b>&nbsp;<i>di Luciano Biancardi</i></div>",
+      "free": null,
+      "priceText": "",
+      "bookingUrl": "https://www.comune.rho.mi.it/it-it/vivere-il-comune/eventi/classici-a-colazione-gruppo-di-lettura-classici-130400-1-eabc19d34099fef27eb3e0d2495071a6",
+      "sourceName": "Comune di Rho",
+      "sourceUrl": "https://www.comune.rho.mi.it/it-it/vivere-il-comune/eventi/classici-a-colazione-gruppo-di-lettura-classici-130400-1-eabc19d34099fef27eb3e0d2495071a6",
+      "sourceType": "official",
+      "confidence": "Confermato",
+      "organiser": "",
+      "imageUrl": null,
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
+      "areaId": "parabiago",
+      "locationPrecision": "town",
+      "rankingScore": 50.0,
+      "recurringSeriesId": null,
+      "id": "2c8862b8f086ca52"
     },
     {
       "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
@@ -1455,7 +1368,7 @@
       "confidence": "Probabile",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 45.0,
@@ -1484,7 +1397,7 @@
       "confidence": "Probabile",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 45.0,
@@ -1513,7 +1426,7 @@
       "confidence": "Probabile",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 45.0,
@@ -1542,7 +1455,7 @@
       "confidence": "Probabile",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 43,
@@ -1571,7 +1484,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 42.0,
@@ -1600,7 +1513,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 42.0,
@@ -1629,7 +1542,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 42.0,
@@ -1658,7 +1571,7 @@
       "confidence": "Confermato",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 42.0,
@@ -1687,7 +1600,7 @@
       "confidence": "Probabile",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 38,
@@ -1716,70 +1629,12 @@
       "confidence": "Probabile",
       "organiser": "",
       "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
+      "lastCheckedAt": "2026-11-29T15:14:42.998264+01:00",
       "areaId": "parabiago",
       "locationPrecision": "town",
       "rankingScore": 31,
       "recurringSeriesId": null,
       "id": "240543a50a246127"
-    },
-    {
-      "title": "La Balera Dell’ortica – Milano",
-      "start": "2026-11-29T11:00:00+01:00",
-      "end": null,
-      "venue": "Milano",
-      "address": "",
-      "city": "Milano",
-      "latitude": 45.4642,
-      "longitude": 9.19,
-      "distanceKm": 21.5,
-      "category": "other",
-      "categoryLabel": "Altro",
-      "description": "Vinyl Market – La Balera Dell’ortica – Milano domenica 29 novembre 2026 ore 11:00 alle ore 19:00",
-      "free": null,
-      "priceText": "",
-      "bookingUrl": "https://www.cheventi.it/eventi/2026-vinyl-market-la-balera-dellortica-milano-mi/",
-      "sourceName": "Cheventi Milano",
-      "sourceUrl": "https://www.cheventi.it/eventi/2026-vinyl-market-la-balera-dellortica-milano-mi/",
-      "sourceType": "aggregator",
-      "confidence": "Probabile",
-      "organiser": "",
-      "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
-      "areaId": "parabiago",
-      "locationPrecision": "town",
-      "rankingScore": 26,
-      "recurringSeriesId": null,
-      "id": "1b158e6cc97bd8b3"
-    },
-    {
-      "title": "Fiera Feroce – 28/29 Novembre In Sos Fornace A Rho (Mi)",
-      "start": "2026-11-29T15:00:00+01:00",
-      "end": null,
-      "venue": "Milano",
-      "address": "",
-      "city": "Milano",
-      "latitude": 45.4642,
-      "longitude": 9.19,
-      "distanceKm": 21.5,
-      "category": "community",
-      "categoryLabel": "Comunità",
-      "description": "La Terra Trema 2026 – Fiera Feroce – 28/29 Novembre In Sos Fornace A Rho (Mi) da sabato 28 novembre 2026 a domenica 29 novembre 2026 ore 15:00 alle ore 23:59",
-      "free": null,
-      "priceText": "",
-      "bookingUrl": "https://www.cheventi.it/eventi/2026-la-terra-trema-fiera-feroce-2829-novembre-in-sos-fornace-a-rho-mi/",
-      "sourceName": "Cheventi Milano",
-      "sourceUrl": "https://www.cheventi.it/eventi/2026-la-terra-trema-fiera-feroce-2829-novembre-in-sos-fornace-a-rho-mi/",
-      "sourceType": "aggregator",
-      "confidence": "Probabile",
-      "organiser": "",
-      "imageUrl": null,
-      "lastCheckedAt": "2026-11-28T23:47:14.046900+01:00",
-      "areaId": "parabiago",
-      "locationPrecision": "town",
-      "rankingScore": 26,
-      "recurringSeriesId": null,
-      "id": "a8b5cd765889c993"
     }
   ],
   "sourceHealth": [
@@ -1787,13 +1642,13 @@
       "id": "cheventi-milano",
       "name": "Cheventi Milano",
       "fetchStatus": "ok",
-      "rawRecordsFound": 9,
-      "recordsParsed": 9,
-      "recordsRejectedByDate": 4,
+      "rawRecordsFound": 10,
+      "recordsParsed": 10,
+      "recordsRejectedByDate": 7,
       "recordsRejectedByLocation": 0,
       "recordsRejectedByRadius": 0,
       "recordsRejectedAsDuplicates": 0,
-      "acceptedRecords": 5,
+      "acceptedRecords": 3,
       "failureMessage": null
     },
     {
@@ -1826,13 +1681,13 @@
       "id": "rho",
       "name": "Comune di Rho",
       "fetchStatus": "ok",
-      "rawRecordsFound": 77,
-      "recordsParsed": 77,
-      "recordsRejectedByDate": 29,
+      "rawRecordsFound": 67,
+      "recordsParsed": 67,
+      "recordsRejectedByDate": 21,
       "recordsRejectedByLocation": 0,
       "recordsRejectedByRadius": 0,
       "recordsRejectedAsDuplicates": 0,
-      "acceptedRecords": 48,
+      "acceptedRecords": 46,
       "failureMessage": null
     },
     {
@@ -1865,13 +1720,13 @@
       "id": "jazzaltro",
       "name": "VareseNews – JAZZaltro",
       "fetchStatus": "ok",
-      "rawRecordsFound": 31,
-      "recordsParsed": 31,
-      "recordsRejectedByDate": 16,
+      "rawRecordsFound": 21,
+      "recordsParsed": 21,
+      "recordsRejectedByDate": 12,
       "recordsRejectedByLocation": 0,
       "recordsRejectedByRadius": 0,
-      "recordsRejectedAsDuplicates": 7,
-      "acceptedRecords": 8,
+      "recordsRejectedAsDuplicates": 2,
+      "acceptedRecords": 7,
       "failureMessage": null
     },
     {
@@ -1902,10 +1757,10 @@
     }
   ],
   "rejections": {
-    "date": 68,
+    "date": 59,
     "location": 0,
     "radius": 0,
-    "duplicate": 7
+    "duplicate": 2
   },
   "pipelineTrace": [
     {
@@ -1944,49 +1799,19 @@
       "parsedDate": "2026-11-29T11:00:00+01:00",
       "parsedTown": "Milano",
       "area": "parabiago",
-      "terminalState": "INCLUDED_IN_FINAL_DATASET",
-      "finalEventId": "1b158e6cc97bd8b3",
+      "terminalState": "OUTSIDE_DATE_WINDOW",
+      "finalEventId": null,
       "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
       "coordinates": [
         45.4642,
         9.19
       ],
       "distanceKm": 21.5
-    },
-    {
-      "source": "Cheventi Milano",
-      "title": "STATION a Paderno Dugnano",
-      "parsedDate": "2026-11-28T21:30:00+01:00",
-      "parsedTown": "Paderno Dugnano",
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.554,
-        8.946
-      ],
-      "distanceKm": 0.0
     },
     {
       "source": "Cheventi Milano",
       "title": "Fiera Feroce – 28/29 Novembre In Sos Fornace A Rho (Mi)",
       "parsedDate": "2026-11-29T15:00:00+01:00",
-      "parsedTown": "Milano",
-      "area": "parabiago",
-      "terminalState": "INCLUDED_IN_FINAL_DATASET",
-      "finalEventId": "a8b5cd765889c993",
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.4642,
-        9.19
-      ],
-      "distanceKm": 21.5
-    },
-    {
-      "source": "Cheventi Milano",
-      "title": "Rock’n’roll Rho",
-      "parsedDate": "2026-11-28T21:30:00+01:00",
       "parsedTown": "Milano",
       "area": "parabiago",
       "terminalState": "OUTSIDE_DATE_WINDOW",
@@ -2044,6 +1869,51 @@
       "distanceKm": 21.5
     },
     {
+      "source": "Cheventi Milano",
+      "title": "Visita guidata di Santa Maria alla Fontana miracoli e Rinascimento a Milano",
+      "parsedDate": "2026-11-29T15:00:00+01:00",
+      "parsedTown": "Milano",
+      "area": "parabiago",
+      "terminalState": "OUTSIDE_DATE_WINDOW",
+      "finalEventId": null,
+      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
+      "coordinates": [
+        45.4642,
+        9.19
+      ],
+      "distanceKm": 21.5
+    },
+    {
+      "source": "Cheventi Milano",
+      "title": "Sagra dei Pici e del Cinghiale Legnano",
+      "parsedDate": "2026-11-27T19:00:00+01:00",
+      "parsedTown": "Milano",
+      "area": "parabiago",
+      "terminalState": "OUTSIDE_DATE_WINDOW",
+      "finalEventId": null,
+      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
+      "coordinates": [
+        45.4642,
+        9.19
+      ],
+      "distanceKm": 21.5
+    },
+    {
+      "source": "Cheventi Milano",
+      "title": "Si continua a studiare… con Claudio Ruberti e Marco Gallizioli ! a Milano",
+      "parsedDate": "2025-10-18T14:30:00+02:00",
+      "parsedTown": "Milano da",
+      "area": "parabiago",
+      "terminalState": "OUTSIDE_DATE_WINDOW",
+      "finalEventId": null,
+      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
+      "coordinates": [
+        45.4642,
+        9.19
+      ],
+      "distanceKm": 21.5
+    },
+    {
       "source": "LegnanoNews",
       "title": "eventi",
       "parsedDate": "2026-10-31T00:00:00+01:00",
@@ -2088,8 +1958,8 @@
         "@type": "Place"
       },
       "area": "parabiago",
-      "terminalState": "INCLUDED_IN_FINAL_DATASET",
-      "finalEventId": "9f43b665f6bb3f02",
+      "terminalState": "OUTSIDE_DATE_WINDOW",
+      "finalEventId": null,
       "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
       "coordinates": [
         45.5253,
@@ -2147,30 +2017,6 @@
     },
     {
       "source": "Comune di Rho",
-      "title": "Natale 2026. Accendiamo l'Albero di Natale",
-      "parsedDate": "2026-11-28T00:00:00.0000000",
-      "parsedTown": {
-        "address": [
-          {
-            "@context": "http://schema.org",
-            "@type": "PostalAddress"
-          }
-        ],
-        "@context": "http://schema.org",
-        "@type": "Place"
-      },
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5253,
-        9.0404
-      ],
-      "distanceKm": 8.0
-    },
-    {
-      "source": "Comune di Rho",
       "title": "Un Natale da vetrina. Accendiamo insieme la magia delle feste!",
       "parsedDate": "2026-11-28T00:00:00.0000000",
       "parsedTown": {
@@ -2186,54 +2032,6 @@
       "area": "parabiago",
       "terminalState": "INCLUDED_IN_FINAL_DATASET",
       "finalEventId": "f70aa73f54b0bd0e",
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5253,
-        9.0404
-      ],
-      "distanceKm": 8.0
-    },
-    {
-      "source": "Comune di Rho",
-      "title": "Concerto dedicato a don Giulio Rusconi: la banda che ha fatto nascere compie 125 anni",
-      "parsedDate": "2026-11-28T00:00:00.0000000",
-      "parsedTown": {
-        "address": [
-          {
-            "@context": "http://schema.org",
-            "@type": "PostalAddress"
-          }
-        ],
-        "@context": "http://schema.org",
-        "@type": "Place"
-      },
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5253,
-        9.0404
-      ],
-      "distanceKm": 8.0
-    },
-    {
-      "source": "Comune di Rho",
-      "title": "Essere volontari: il dono del tempo",
-      "parsedDate": "2026-11-28T00:00:00.0000000",
-      "parsedTown": {
-        "address": [
-          {
-            "@context": "http://schema.org",
-            "@type": "PostalAddress"
-          }
-        ],
-        "@context": "http://schema.org",
-        "@type": "Place"
-      },
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
       "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
       "coordinates": [
         45.5253,
@@ -2267,175 +2065,7 @@
     },
     {
       "source": "Comune di Rho",
-      "title": "Giornata internazionale contro la violenza di genere",
-      "parsedDate": "2026-11-28T00:00:00.0000000",
-      "parsedTown": {
-        "address": [
-          {
-            "@context": "http://schema.org",
-            "@type": "PostalAddress"
-          }
-        ],
-        "@context": "http://schema.org",
-        "@type": "Place"
-      },
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5253,
-        9.0404
-      ],
-      "distanceKm": 8.0
-    },
-    {
-      "source": "Comune di Rho",
-      "title": "Rho all’alba: alla scoperta degli uccelli della nostra città",
-      "parsedDate": "2026-11-28T00:00:00.0000000",
-      "parsedTown": {
-        "address": [
-          {
-            "@context": "http://schema.org",
-            "@type": "PostalAddress"
-          }
-        ],
-        "@context": "http://schema.org",
-        "@type": "Place"
-      },
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5253,
-        9.0404
-      ],
-      "distanceKm": 8.0
-    },
-    {
-      "source": "Comune di Rho",
-      "title": "Trame d'autore - Scrittrici e scrittori locali - Sergio Borlenghi",
-      "parsedDate": "2026-11-28T00:00:00.0000000",
-      "parsedTown": {
-        "address": [
-          {
-            "@context": "http://schema.org",
-            "@type": "PostalAddress"
-          }
-        ],
-        "@context": "http://schema.org",
-        "@type": "Place"
-      },
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5253,
-        9.0404
-      ],
-      "distanceKm": 8.0
-    },
-    {
-      "source": "Comune di Rho",
-      "title": "Volpi, topi e caccia ai libri",
-      "parsedDate": "2026-11-28T00:00:00.0000000",
-      "parsedTown": {
-        "address": [
-          {
-            "@context": "http://schema.org",
-            "@type": "PostalAddress"
-          }
-        ],
-        "@context": "http://schema.org",
-        "@type": "Place"
-      },
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5253,
-        9.0404
-      ],
-      "distanceKm": 8.0
-    },
-    {
-      "source": "Comune di Rho",
-      "title": "Burba Game Nights",
-      "parsedDate": "2026-11-28T00:00:00.0000000",
-      "parsedTown": {
-        "address": [
-          {
-            "@context": "http://schema.org",
-            "@type": "PostalAddress"
-          }
-        ],
-        "@context": "http://schema.org",
-        "@type": "Place"
-      },
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5253,
-        9.0404
-      ],
-      "distanceKm": 8.0
-    },
-    {
-      "source": "Comune di Rho",
       "title": "La Bohème Opera in quattro quadri",
-      "parsedDate": "2026-11-28T00:00:00.0000000",
-      "parsedTown": {
-        "address": [
-          {
-            "@context": "http://schema.org",
-            "@type": "PostalAddress"
-          }
-        ],
-        "@context": "http://schema.org",
-        "@type": "Place"
-      },
-      "area": "parabiago",
-      "terminalState": "INCLUDED_IN_FINAL_DATASET",
-      "finalEventId": "5ae9868143e0fa3a",
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5253,
-        9.0404
-      ],
-      "distanceKm": 8.0
-    },
-    {
-      "source": "Comune di Rho",
-      "title": "Nati per...leggere, cantare, giocare",
-      "parsedDate": "2026-11-28T00:00:00.0000000",
-      "parsedTown": {
-        "address": [
-          {
-            "@context": "http://schema.org",
-            "@type": "PostalAddress"
-          }
-        ],
-        "@context": "http://schema.org",
-        "@type": "Place"
-      },
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5253,
-        9.0404
-      ],
-      "distanceKm": 8.0
-    },
-    {
-      "source": "Comune di Rho",
-      "title": "Formazione adulti per la lettura ad alta voce rivolta alla fascia 6-11 anni",
       "parsedDate": "2026-11-28T00:00:00.0000000",
       "parsedTown": {
         "address": [
@@ -2472,8 +2102,8 @@
         "@type": "Place"
       },
       "area": "parabiago",
-      "terminalState": "INCLUDED_IN_FINAL_DATASET",
-      "finalEventId": "7b4433243fb80bee",
+      "terminalState": "OUTSIDE_DATE_WINDOW",
+      "finalEventId": null,
       "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
       "coordinates": [
         45.5253,
@@ -3480,8 +3110,8 @@
         "@type": "Place"
       },
       "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
+      "terminalState": "INCLUDED_IN_FINAL_DATASET",
+      "finalEventId": "6ad46ebbae93841a",
       "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
       "coordinates": [
         45.5253,
@@ -4245,8 +3875,8 @@
       "parsedDate": "2026-11-29T00:00:00+01:00",
       "parsedTown": "Legnano",
       "area": "parabiago",
-      "terminalState": "INCLUDED_IN_FINAL_DATASET",
-      "finalEventId": "fbf4bf3794daf24c",
+      "terminalState": "OUTSIDE_DATE_WINDOW",
+      "finalEventId": null,
       "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
       "coordinates": [
         45.5942,
@@ -4258,78 +3888,6 @@
       "source": "VareseNews – JAZZaltro",
       "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
       "parsedDate": "2026-11-29T00:00:00+01:00",
-      "parsedTown": "Legnano",
-      "area": "parabiago",
-      "terminalState": "DUPLICATE_OF_EXISTING",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5942,
-        8.9173
-      ],
-      "distanceKm": 5.0,
-      "canonicalTitle": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "canonicalStart": "2026-11-29T00:00:00+01:00",
-      "canonicalDuplicateId": "b2058fefdbc73794"
-    },
-    {
-      "source": "VareseNews – JAZZaltro",
-      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-29T00:00:00+01:00",
-      "parsedTown": "Legnano",
-      "area": "parabiago",
-      "terminalState": "DUPLICATE_OF_EXISTING",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5942,
-        8.9173
-      ],
-      "distanceKm": 5.0,
-      "canonicalTitle": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "canonicalStart": "2026-11-29T00:00:00+01:00",
-      "canonicalDuplicateId": "b2058fefdbc73794"
-    },
-    {
-      "source": "VareseNews – JAZZaltro",
-      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-29T00:00:00+01:00",
-      "parsedTown": "Legnano",
-      "area": "parabiago",
-      "terminalState": "DUPLICATE_OF_EXISTING",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5942,
-        8.9173
-      ],
-      "distanceKm": 5.0,
-      "canonicalTitle": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "canonicalStart": "2026-11-29T00:00:00+01:00",
-      "canonicalDuplicateId": "b2058fefdbc73794"
-    },
-    {
-      "source": "VareseNews – JAZZaltro",
-      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-29T00:00:00+01:00",
-      "parsedTown": "Legnano",
-      "area": "parabiago",
-      "terminalState": "DUPLICATE_OF_EXISTING",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5942,
-        8.9173
-      ],
-      "distanceKm": 5.0,
-      "canonicalTitle": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "canonicalStart": "2026-11-29T00:00:00+01:00",
-      "canonicalDuplicateId": "b2058fefdbc73794"
-    },
-    {
-      "source": "VareseNews – JAZZaltro",
-      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-28T00:00:00+01:00",
       "parsedTown": "Legnano",
       "area": "parabiago",
       "terminalState": "OUTSIDE_DATE_WINDOW",
@@ -4344,7 +3902,7 @@
     {
       "source": "VareseNews – JAZZaltro",
       "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-28T00:00:00+01:00",
+      "parsedDate": "2026-11-29T00:00:00+01:00",
       "parsedTown": "Legnano",
       "area": "parabiago",
       "terminalState": "OUTSIDE_DATE_WINDOW",
@@ -4359,7 +3917,22 @@
     {
       "source": "VareseNews – JAZZaltro",
       "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-28T00:00:00+01:00",
+      "parsedDate": "2026-11-29T00:00:00+01:00",
+      "parsedTown": "Legnano",
+      "area": "parabiago",
+      "terminalState": "OUTSIDE_DATE_WINDOW",
+      "finalEventId": null,
+      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
+      "coordinates": [
+        45.5942,
+        8.9173
+      ],
+      "distanceKm": 5.0
+    },
+    {
+      "source": "VareseNews – JAZZaltro",
+      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
+      "parsedDate": "2026-11-29T00:00:00+01:00",
       "parsedTown": "Legnano",
       "area": "parabiago",
       "terminalState": "OUTSIDE_DATE_WINDOW",
@@ -4390,114 +3963,6 @@
       "source": "VareseNews – JAZZaltro",
       "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
       "parsedDate": "2026-11-29T00:00:00+01:00",
-      "parsedTown": "Legnano",
-      "area": "parabiago",
-      "terminalState": "DUPLICATE_OF_EXISTING",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5942,
-        8.9173
-      ],
-      "distanceKm": 5.0,
-      "canonicalTitle": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "canonicalStart": "2026-11-29T00:00:00+01:00",
-      "canonicalDuplicateId": "b2058fefdbc73794"
-    },
-    {
-      "source": "VareseNews – JAZZaltro",
-      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-28T00:00:00+01:00",
-      "parsedTown": "Legnano",
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5942,
-        8.9173
-      ],
-      "distanceKm": 5.0
-    },
-    {
-      "source": "VareseNews – JAZZaltro",
-      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-28T00:00:00+01:00",
-      "parsedTown": "Legnano",
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5942,
-        8.9173
-      ],
-      "distanceKm": 5.0
-    },
-    {
-      "source": "VareseNews – JAZZaltro",
-      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-28T00:00:00+01:00",
-      "parsedTown": "Legnano",
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5942,
-        8.9173
-      ],
-      "distanceKm": 5.0
-    },
-    {
-      "source": "VareseNews – JAZZaltro",
-      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-28T00:00:00+01:00",
-      "parsedTown": "Legnano",
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5942,
-        8.9173
-      ],
-      "distanceKm": 5.0
-    },
-    {
-      "source": "VareseNews – JAZZaltro",
-      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-28T00:00:00+01:00",
-      "parsedTown": "Legnano",
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5942,
-        8.9173
-      ],
-      "distanceKm": 5.0
-    },
-    {
-      "source": "VareseNews – JAZZaltro",
-      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-27T00:00:00+01:00",
-      "parsedTown": "Legnano",
-      "area": "parabiago",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/parabiago.json",
-      "coordinates": [
-        45.5942,
-        8.9173
-      ],
-      "distanceKm": 5.0
-    },
-    {
-      "source": "VareseNews – JAZZaltro",
-      "title": "Doppia serata con JAZZaltro: a Busto Arsizio e San Giorgio su Legnano arrivano i grandi nomi del jazz",
-      "parsedDate": "2026-11-28T00:00:00+01:00",
       "parsedTown": "Legnano",
       "area": "parabiago",
       "terminalState": "OUTSIDE_DATE_WINDOW",
