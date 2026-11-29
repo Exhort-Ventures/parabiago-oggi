@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:14:42.998264+01:00",
+  "updatedAt": "2026-11-30T00:07:30.319143+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -7,13 +7,13 @@
           "id": "cheventi-milano",
           "name": "Cheventi Milano",
           "fetchStatus": "ok",
-          "rawRecordsFound": 10,
-          "recordsParsed": 10,
-          "recordsRejectedByDate": 7,
+          "rawRecordsFound": 8,
+          "recordsParsed": 8,
+          "recordsRejectedByDate": 3,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 3,
+          "acceptedRecords": 5,
           "failureMessage": null
         },
         {
@@ -46,9 +46,9 @@
           "id": "rho",
           "name": "Comune di Rho",
           "fetchStatus": "ok",
-          "rawRecordsFound": 67,
-          "recordsParsed": 67,
-          "recordsRejectedByDate": 21,
+          "rawRecordsFound": 64,
+          "recordsParsed": 64,
+          "recordsRejectedByDate": 18,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
@@ -122,7 +122,7 @@
         }
       ],
       "rejections": {
-        "date": 59,
+        "date": 52,
         "location": 0,
         "radius": 0,
         "duplicate": 2

@@ -1,12 +1,15 @@
 {
-  "generatedAt": "2026-11-29T15:14:42.998264+01:00",
+  "generatedAt": "2026-11-30T00:07:30.319143+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 56,
-      "distinctEventSeries": 56,
+      "totalFutureDateRecords": 58,
+      "distinctEventSeries": 58,
       "representedTowns": [
+        "Cusano Milanino",
         "Legnano",
         "Milano",
+        "Milano da",
+        "Paderno Dugnano",
         "Rho"
       ],
       "representedCategories": [
@@ -26,7 +29,7 @@
         "official"
       ],
       "acceptedRecordsBySource": {
-        "Cheventi Milano": 3,
+        "Cheventi Milano": 5,
         "Cheventi Rho": 0,
         "LegnanoNews": 0,
         "Comune di Rho": 46,
@@ -48,11 +51,11 @@
       ],
       "oldestEventDate": "2026-11-28T01:00:00+01:00",
       "newestEventDate": "2027-02-27T01:00:00+01:00",
-      "largestProgrammeShare": 0.018,
+      "largestProgrammeShare": 0.017,
       "eventsExpiringNext7Days": 6,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 61,
-        "change": -5
+        "previousCount": 56,
+        "change": 2
       },
       "warnings": []
     },
