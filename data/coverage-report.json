@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T17:54:41.523744+01:00",
+  "generatedAt": "2026-12-01T08:42:45.924766+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 60,
-      "distinctEventSeries": 60,
+      "totalFutureDateRecords": 57,
+      "distinctEventSeries": 57,
       "representedTowns": [
         "Cusano Milanino",
         "Legnano",
@@ -31,16 +31,17 @@
       "acceptedRecordsBySource": {
         "Cheventi Milano": 5,
         "Cheventi Rho": 0,
-        "LegnanoNews": 1,
-        "Comune di Rho": 47,
+        "LegnanoNews": 0,
+        "Comune di Rho": 46,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
-        "VareseNews – JAZZaltro": 7,
+        "VareseNews – JAZZaltro": 6,
         "Comune di Busto Arsizio – BA Estate": 0,
         "Comune di Busto Arsizio – BA Estate PDF": 0
       },
       "zeroResultSources": [
         "Cheventi Rho",
+        "LegnanoNews",
         "Comune di Rho programma",
         "LegnanoNews – La Bella Estate",
         "Comune di Busto Arsizio – BA Estate"
@@ -50,11 +51,11 @@
       ],
       "oldestEventDate": "2026-11-28T01:00:00+01:00",
       "newestEventDate": "2027-02-28T01:00:00+01:00",
-      "largestProgrammeShare": 0.017,
+      "largestProgrammeShare": 0.018,
       "eventsExpiringNext7Days": 5,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 58,
-        "change": 2
+        "previousCount": 60,
+        "change": -3
       },
       "warnings": []
     },
