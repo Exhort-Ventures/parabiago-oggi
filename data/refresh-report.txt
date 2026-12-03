@@ -1,2 +1,2 @@
-parabiago: 81 accepted
+parabiago: 12 accepted
 ossola: 0 accepted

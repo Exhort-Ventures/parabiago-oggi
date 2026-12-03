@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:26:06.554220+01:00",
+  "updatedAt": "2026-12-03T19:48:29.435894+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -45,15 +45,15 @@
         {
           "id": "rho",
           "name": "Comune di Rho",
-          "fetchStatus": "ok",
-          "rawRecordsFound": 89,
-          "recordsParsed": 89,
-          "recordsRejectedByDate": 18,
+          "fetchStatus": "failed",
+          "rawRecordsFound": 0,
+          "recordsParsed": 0,
+          "recordsRejectedByDate": 0,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 71,
-          "failureMessage": null
+          "acceptedRecords": 0,
+          "failureMessage": "HTTPSConnectionPool(host='www.comune.rho.mi.it', port=443): Max retries exceeded with url: /it-it/vivere-il-comune/eventi/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.comune.rho.mi.it', port=443) at 0x7e36e"
         },
         {
           "id": "rho-programme",
@@ -85,22 +85,22 @@
           "id": "jazzaltro",
           "name": "VareseNews – JAZZaltro",
           "fetchStatus": "ok",
-          "rawRecordsFound": 16,
-          "recordsParsed": 16,
+          "rawRecordsFound": 20,
+          "recordsParsed": 20,
           "recordsRejectedByDate": 7,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
-          "recordsRejectedAsDuplicates": 3,
-          "acceptedRecords": 6,
+          "recordsRejectedAsDuplicates": 5,
+          "acceptedRecords": 8,
           "failureMessage": null
         },
         {
           "id": "ba-estate",
           "name": "Comune di Busto Arsizio – BA Estate",
           "fetchStatus": "ok",
-          "rawRecordsFound": 5,
-          "recordsParsed": 5,
-          "recordsRejectedByDate": 5,
+          "rawRecordsFound": 0,
+          "recordsParsed": 0,
+          "recordsRejectedByDate": 0,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
@@ -122,10 +122,10 @@
         }
       ],
       "rejections": {
-        "date": 47,
+        "date": 24,
         "location": 0,
         "radius": 0,
-        "duplicate": 3
+        "duplicate": 5
       }
     },
     "ossola": {
