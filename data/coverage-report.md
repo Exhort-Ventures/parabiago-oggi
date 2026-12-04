@@ -2,8 +2,8 @@
 
 ## parabiago
 
-- Records: 79
-- Series: 79
+- Records: 78
+- Series: 78
 - Towns: Cusano Milanino, Legnano, Milano, Milano da, Rho
 - Warnings: none
 

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:00:08.571545+01:00",
+  "updatedAt": "2026-12-05T00:55:29.183326+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -46,9 +46,9 @@
           "id": "rho",
           "name": "Comune di Rho",
           "fetchStatus": "ok",
-          "rawRecordsFound": 90,
-          "recordsParsed": 90,
-          "recordsRejectedByDate": 21,
+          "rawRecordsFound": 85,
+          "recordsParsed": 85,
+          "recordsRejectedByDate": 16,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
@@ -87,11 +87,11 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 20,
           "recordsParsed": 20,
-          "recordsRejectedByDate": 8,
+          "recordsRejectedByDate": 9,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 5,
-          "acceptedRecords": 7,
+          "acceptedRecords": 6,
           "failureMessage": null
         },
         {
@@ -122,7 +122,7 @@
         }
       ],
       "rejections": {
-        "date": 54,
+        "date": 50,
         "location": 0,
         "radius": 0,
         "duplicate": 5

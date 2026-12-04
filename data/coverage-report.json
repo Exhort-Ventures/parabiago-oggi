@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T15:00:08.571545+01:00",
+  "generatedAt": "2026-12-05T00:55:29.183326+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 79,
-      "distinctEventSeries": 79,
+      "totalFutureDateRecords": 78,
+      "distinctEventSeries": 78,
       "representedTowns": [
         "Cusano Milanino",
         "Legnano",
@@ -34,7 +34,7 @@
         "Comune di Rho": 69,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
-        "VareseNews – JAZZaltro": 7,
+        "VareseNews – JAZZaltro": 6,
         "Comune di Busto Arsizio – BA Estate": 0,
         "Comune di Busto Arsizio – BA Estate PDF": 0
       },
@@ -53,8 +53,8 @@
       "largestProgrammeShare": 0.013,
       "eventsExpiringNext7Days": 15,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 12,
-        "change": 67
+        "previousCount": 79,
+        "change": -1
       },
       "warnings": []
     },
