@@ -1,33 +1,40 @@
 {
-  "generatedAt": "2026-12-03T19:48:29.435894+01:00",
+  "generatedAt": "2026-12-04T15:00:08.571545+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 12,
-      "distinctEventSeries": 12,
+      "totalFutureDateRecords": 79,
+      "distinctEventSeries": 79,
       "representedTowns": [
         "Cusano Milanino",
         "Legnano",
         "Milano",
         "Milano da",
-        "Paderno Dugnano"
+        "Rho"
       ],
       "representedCategories": [
+        "cinema",
+        "culture",
+        "festivals",
+        "food",
         "music",
         "nightlife",
-        "other"
+        "other",
+        "sport",
+        "workshops"
       ],
       "representedSourceFamilies": [
         "aggregator",
-        "local_media"
+        "local_media",
+        "official"
       ],
       "acceptedRecordsBySource": {
-        "Cheventi Milano": 4,
+        "Cheventi Milano": 3,
         "Cheventi Rho": 0,
         "LegnanoNews": 0,
-        "Comune di Rho": 0,
+        "Comune di Rho": 69,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
-        "VareseNews – JAZZaltro": 8,
+        "VareseNews – JAZZaltro": 7,
         "Comune di Busto Arsizio – BA Estate": 0,
         "Comune di Busto Arsizio – BA Estate PDF": 0
       },
@@ -39,20 +46,17 @@
         "Comune di Busto Arsizio – BA Estate"
       ],
       "failedSources": [
-        "Comune di Rho",
         "Comune di Busto Arsizio – BA Estate PDF"
       ],
-      "oldestEventDate": "2026-12-04T00:00:00+01:00",
-      "newestEventDate": "2026-12-17T00:00:00+01:00",
-      "largestProgrammeShare": 0.083,
-      "eventsExpiringNext7Days": 0,
+      "oldestEventDate": "2026-11-28T01:00:00+01:00",
+      "newestEventDate": "2027-03-03T01:00:00+01:00",
+      "largestProgrammeShare": 0.013,
+      "eventsExpiringNext7Days": 15,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 81,
-        "change": -69
+        "previousCount": 12,
+        "change": 67
       },
-      "warnings": [
-        "WARNING: event count fell by more than 30%"
-      ]
+      "warnings": []
     },
     "ossola": {
       "totalFutureDateRecords": 0,

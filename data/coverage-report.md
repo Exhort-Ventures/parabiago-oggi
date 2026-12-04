@@ -2,10 +2,10 @@
 
 ## parabiago
 
-- Records: 12
-- Series: 12
-- Towns: Cusano Milanino, Legnano, Milano, Milano da, Paderno Dugnano
-- Warnings: WARNING: event count fell by more than 30%
+- Records: 79
+- Series: 79
+- Towns: Cusano Milanino, Legnano, Milano, Milano da, Rho
+- Warnings: none
 
 ## ossola
 
