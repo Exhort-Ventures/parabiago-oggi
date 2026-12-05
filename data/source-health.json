@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:55:29.183326+01:00",
+  "updatedAt": "2026-12-05T15:21:26.652866+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -48,11 +48,11 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 85,
           "recordsParsed": 85,
-          "recordsRejectedByDate": 16,
+          "recordsRejectedByDate": 17,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 69,
+          "acceptedRecords": 68,
           "failureMessage": null
         },
         {
@@ -85,12 +85,12 @@
           "id": "jazzaltro",
           "name": "VareseNews – JAZZaltro",
           "fetchStatus": "ok",
-          "rawRecordsFound": 20,
-          "recordsParsed": 20,
-          "recordsRejectedByDate": 9,
+          "rawRecordsFound": 21,
+          "recordsParsed": 21,
+          "recordsRejectedByDate": 8,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
-          "recordsRejectedAsDuplicates": 5,
+          "recordsRejectedAsDuplicates": 7,
           "acceptedRecords": 6,
           "failureMessage": null
         },
@@ -125,7 +125,7 @@
         "date": 50,
         "location": 0,
         "radius": 0,
-        "duplicate": 5
+        "duplicate": 7
       }
     },
     "ossola": {
