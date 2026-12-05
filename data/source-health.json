@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:21:26.652866+01:00",
+  "updatedAt": "2026-12-06T00:15:12.238893+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -9,11 +9,11 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 7,
           "recordsParsed": 7,
-          "recordsRejectedByDate": 4,
+          "recordsRejectedByDate": 5,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 3,
+          "acceptedRecords": 2,
           "failureMessage": null
         },
         {
@@ -46,9 +46,9 @@
           "id": "rho",
           "name": "Comune di Rho",
           "fetchStatus": "ok",
-          "rawRecordsFound": 85,
-          "recordsParsed": 85,
-          "recordsRejectedByDate": 17,
+          "rawRecordsFound": 84,
+          "recordsParsed": 84,
+          "recordsRejectedByDate": 16,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
@@ -87,11 +87,11 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 21,
           "recordsParsed": 21,
-          "recordsRejectedByDate": 8,
+          "recordsRejectedByDate": 11,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
-          "recordsRejectedAsDuplicates": 7,
-          "acceptedRecords": 6,
+          "recordsRejectedAsDuplicates": 5,
+          "acceptedRecords": 5,
           "failureMessage": null
         },
         {
@@ -122,10 +122,10 @@
         }
       ],
       "rejections": {
-        "date": 50,
+        "date": 53,
         "location": 0,
         "radius": 0,
-        "duplicate": 7
+        "duplicate": 5
       }
     },
     "ossola": {
