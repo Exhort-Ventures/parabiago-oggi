@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:21:31.600850+01:00",
+  "updatedAt": "2026-12-07T17:59:06.394984+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -7,13 +7,13 @@
           "id": "cheventi-milano",
           "name": "Cheventi Milano",
           "fetchStatus": "ok",
-          "rawRecordsFound": 8,
-          "recordsParsed": 8,
-          "recordsRejectedByDate": 8,
+          "rawRecordsFound": 6,
+          "recordsParsed": 6,
+          "recordsRejectedByDate": 3,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 0,
+          "acceptedRecords": 3,
           "failureMessage": null
         },
         {
@@ -48,11 +48,11 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 81,
           "recordsParsed": 81,
-          "recordsRejectedByDate": 15,
+          "recordsRejectedByDate": 17,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 66,
+          "acceptedRecords": 64,
           "failureMessage": null
         },
         {
@@ -85,12 +85,12 @@
           "id": "jazzaltro",
           "name": "VareseNews – JAZZaltro",
           "fetchStatus": "ok",
-          "rawRecordsFound": 21,
-          "recordsParsed": 21,
-          "recordsRejectedByDate": 11,
+          "rawRecordsFound": 20,
+          "recordsParsed": 20,
+          "recordsRejectedByDate": 7,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
-          "recordsRejectedAsDuplicates": 5,
+          "recordsRejectedAsDuplicates": 8,
           "acceptedRecords": 5,
           "failureMessage": null
         },
@@ -122,10 +122,10 @@
         }
       ],
       "rejections": {
-        "date": 54,
+        "date": 47,
         "location": 0,
         "radius": 0,
-        "duplicate": 5
+        "duplicate": 8
       }
     },
     "ossola": {
