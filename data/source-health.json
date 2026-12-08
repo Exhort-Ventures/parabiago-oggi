@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:59:06.394984+01:00",
+  "updatedAt": "2026-12-08T06:40:45.353163+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -46,13 +46,13 @@
           "id": "rho",
           "name": "Comune di Rho",
           "fetchStatus": "ok",
-          "rawRecordsFound": 81,
-          "recordsParsed": 81,
+          "rawRecordsFound": 79,
+          "recordsParsed": 79,
           "recordsRejectedByDate": 17,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 64,
+          "acceptedRecords": 62,
           "failureMessage": null
         },
         {
@@ -85,13 +85,13 @@
           "id": "jazzaltro",
           "name": "VareseNews – JAZZaltro",
           "fetchStatus": "ok",
-          "rawRecordsFound": 20,
-          "recordsParsed": 20,
-          "recordsRejectedByDate": 7,
+          "rawRecordsFound": 19,
+          "recordsParsed": 19,
+          "recordsRejectedByDate": 8,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
-          "recordsRejectedAsDuplicates": 8,
-          "acceptedRecords": 5,
+          "recordsRejectedAsDuplicates": 7,
+          "acceptedRecords": 4,
           "failureMessage": null
         },
         {
@@ -122,10 +122,10 @@
         }
       ],
       "rejections": {
-        "date": 47,
+        "date": 48,
         "location": 0,
         "radius": 0,
-        "duplicate": 8
+        "duplicate": 7
       }
     },
     "ossola": {

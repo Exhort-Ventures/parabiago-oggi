@@ -2,8 +2,8 @@
 
 ## parabiago
 
-- Records: 72
-- Series: 72
+- Records: 69
+- Series: 69
 - Towns: Legnano, Milano, Rho
 - Warnings: none
 
