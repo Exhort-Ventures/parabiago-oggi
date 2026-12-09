@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:36:52.290475+01:00",
+  "updatedAt": "2026-12-09T19:57:21.287123+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -33,9 +33,9 @@
           "id": "legnanonews",
           "name": "LegnanoNews",
           "fetchStatus": "ok",
-          "rawRecordsFound": 2,
-          "recordsParsed": 2,
-          "recordsRejectedByDate": 2,
+          "rawRecordsFound": 1,
+          "recordsParsed": 1,
+          "recordsRejectedByDate": 1,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
@@ -46,13 +46,13 @@
           "id": "rho",
           "name": "Comune di Rho",
           "fetchStatus": "ok",
-          "rawRecordsFound": 77,
-          "recordsParsed": 77,
+          "rawRecordsFound": 80,
+          "recordsParsed": 80,
           "recordsRejectedByDate": 15,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 62,
+          "acceptedRecords": 65,
           "failureMessage": null
         },
         {
@@ -85,13 +85,13 @@
           "id": "jazzaltro",
           "name": "VareseNews – JAZZaltro",
           "fetchStatus": "ok",
-          "rawRecordsFound": 19,
-          "recordsParsed": 19,
-          "recordsRejectedByDate": 8,
+          "rawRecordsFound": 23,
+          "recordsParsed": 23,
+          "recordsRejectedByDate": 6,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
-          "recordsRejectedAsDuplicates": 7,
-          "acceptedRecords": 4,
+          "recordsRejectedAsDuplicates": 12,
+          "acceptedRecords": 5,
           "failureMessage": null
         },
         {
@@ -122,10 +122,10 @@
         }
       ],
       "rejections": {
-        "date": 46,
+        "date": 43,
         "location": 0,
         "radius": 0,
-        "duplicate": 7
+        "duplicate": 12
       }
     },
     "ossola": {
