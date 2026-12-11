@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T21:52:44.313858+01:00",
+  "generatedAt": "2026-12-11T22:57:42.590493+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 71,
-      "distinctEventSeries": 71,
+      "totalFutureDateRecords": 72,
+      "distinctEventSeries": 72,
       "representedTowns": [
         "Legnano",
         "Milano",
@@ -11,6 +11,7 @@
       ],
       "representedCategories": [
         "cinema",
+        "community",
         "culture",
         "festivals",
         "food",
@@ -26,10 +27,10 @@
         "official"
       ],
       "acceptedRecordsBySource": {
-        "Cheventi Milano": 3,
+        "Cheventi Milano": 6,
         "Cheventi Rho": 0,
         "LegnanoNews": 0,
-        "Comune di Rho": 63,
+        "Comune di Rho": 61,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
         "VareseNews – JAZZaltro": 5,
@@ -49,10 +50,10 @@
       "oldestEventDate": "2026-11-28T01:00:00+01:00",
       "newestEventDate": "2027-03-06T01:00:00+01:00",
       "largestProgrammeShare": 0.014,
-      "eventsExpiringNext7Days": 28,
+      "eventsExpiringNext7Days": 26,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 73,
-        "change": -2
+        "previousCount": 71,
+        "change": 1
       },
       "warnings": []
     },
