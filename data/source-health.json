@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:55:36.994618+01:00",
+  "updatedAt": "2026-12-14T23:38:12.852020+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -7,13 +7,13 @@
           "id": "cheventi-milano",
           "name": "Cheventi Milano",
           "fetchStatus": "ok",
-          "rawRecordsFound": 9,
-          "recordsParsed": 9,
-          "recordsRejectedByDate": 9,
+          "rawRecordsFound": 10,
+          "recordsParsed": 10,
+          "recordsRejectedByDate": 2,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
-          "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 0,
+          "recordsRejectedAsDuplicates": 1,
+          "acceptedRecords": 7,
           "failureMessage": null
         },
         {
@@ -33,26 +33,26 @@
           "id": "legnanonews",
           "name": "LegnanoNews",
           "fetchStatus": "ok",
-          "rawRecordsFound": 2,
-          "recordsParsed": 2,
-          "recordsRejectedByDate": 2,
+          "rawRecordsFound": 3,
+          "recordsParsed": 3,
+          "recordsRejectedByDate": 1,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
-          "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 0,
+          "recordsRejectedAsDuplicates": 1,
+          "acceptedRecords": 1,
           "failureMessage": null
         },
         {
           "id": "rho",
           "name": "Comune di Rho",
           "fetchStatus": "ok",
-          "rawRecordsFound": 64,
-          "recordsParsed": 64,
-          "recordsRejectedByDate": 15,
+          "rawRecordsFound": 61,
+          "recordsParsed": 61,
+          "recordsRejectedByDate": 17,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 49,
+          "acceptedRecords": 44,
           "failureMessage": null
         },
         {
@@ -98,9 +98,9 @@
           "id": "ba-estate",
           "name": "Comune di Busto Arsizio – BA Estate",
           "fetchStatus": "ok",
-          "rawRecordsFound": 0,
-          "recordsParsed": 0,
-          "recordsRejectedByDate": 0,
+          "rawRecordsFound": 7,
+          "recordsParsed": 7,
+          "recordsRejectedByDate": 7,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
@@ -122,10 +122,10 @@
         }
       ],
       "rejections": {
-        "date": 51,
+        "date": 52,
         "location": 0,
         "radius": 0,
-        "duplicate": 0
+        "duplicate": 2
       }
     },
     "ossola": {
