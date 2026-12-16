@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:58:04.948907+01:00",
+  "updatedAt": "2026-12-17T00:26:17.984942+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -9,11 +9,11 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 10,
           "recordsParsed": 10,
-          "recordsRejectedByDate": 3,
+          "recordsRejectedByDate": 2,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 1,
-          "acceptedRecords": 6,
+          "acceptedRecords": 7,
           "failureMessage": null
         },
         {
@@ -35,10 +35,10 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 3,
           "recordsParsed": 3,
-          "recordsRejectedByDate": 1,
+          "recordsRejectedByDate": 2,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
-          "recordsRejectedAsDuplicates": 1,
+          "recordsRejectedAsDuplicates": 0,
           "acceptedRecords": 1,
           "failureMessage": null
         },
@@ -46,9 +46,9 @@
           "id": "rho",
           "name": "Comune di Rho",
           "fetchStatus": "ok",
-          "rawRecordsFound": 58,
-          "recordsParsed": 58,
-          "recordsRejectedByDate": 12,
+          "rawRecordsFound": 57,
+          "recordsParsed": 57,
+          "recordsRejectedByDate": 11,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
@@ -72,9 +72,9 @@
           "id": "legnano-bella-estate",
           "name": "LegnanoNews – La Bella Estate",
           "fetchStatus": "ok",
-          "rawRecordsFound": 1,
-          "recordsParsed": 1,
-          "recordsRejectedByDate": 1,
+          "rawRecordsFound": 2,
+          "recordsParsed": 2,
+          "recordsRejectedByDate": 2,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
@@ -87,11 +87,11 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 10,
           "recordsParsed": 10,
-          "recordsRejectedByDate": 5,
+          "recordsRejectedByDate": 6,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 1,
-          "acceptedRecords": 4,
+          "acceptedRecords": 3,
           "failureMessage": null
         },
         {
@@ -122,10 +122,10 @@
         }
       ],
       "rejections": {
-        "date": 40,
+        "date": 41,
         "location": 0,
         "radius": 0,
-        "duplicate": 3
+        "duplicate": 2
       }
     },
     "ossola": {
@@ -250,19 +250,19 @@
         {
           "id": "tones-natura",
           "name": "Distretto Turistico dei Laghi – Tones Teatro Natura",
-          "fetchStatus": "ok",
-          "rawRecordsFound": 7,
-          "recordsParsed": 7,
-          "recordsRejectedByDate": 7,
+          "fetchStatus": "failed",
+          "rawRecordsFound": 0,
+          "recordsParsed": 0,
+          "recordsRejectedByDate": 0,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
           "acceptedRecords": 0,
-          "failureMessage": null
+          "failureMessage": "HTTPSConnectionPool(host='www.distrettolaghi.it', port=443): Max retries exceeded with url: /it/eventi/crevoladossola-fraz-oira-tones-teatro-natura-2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.distretto"
         }
       ],
       "rejections": {
-        "date": 17,
+        "date": 10,
         "location": 0,
         "radius": 0,
         "duplicate": 0

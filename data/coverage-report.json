@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:58:04.948907+01:00",
+  "generatedAt": "2026-12-17T00:26:17.984942+01:00",
   "areas": {
     "parabiago": {
       "totalFutureDateRecords": 57,
@@ -27,13 +27,13 @@
         "official"
       ],
       "acceptedRecordsBySource": {
-        "Cheventi Milano": 6,
+        "Cheventi Milano": 7,
         "Cheventi Rho": 0,
         "LegnanoNews": 1,
         "Comune di Rho": 46,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
-        "VareseNews – JAZZaltro": 4,
+        "VareseNews – JAZZaltro": 3,
         "Comune di Busto Arsizio – BA Estate": 0,
         "Comune di Busto Arsizio – BA Estate PDF": 0
       },
@@ -51,8 +51,8 @@
       "largestProgrammeShare": 0.018,
       "eventsExpiringNext7Days": 14,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 55,
-        "change": 2
+        "previousCount": 57,
+        "change": 0
       },
       "warnings": []
     },
@@ -83,10 +83,11 @@
         "Formazza Country Festival",
         "Festorum VCO",
         "Comune di Crodo",
-        "Festorum VCO – Festa delle Bionde",
+        "Festorum VCO – Festa delle Bionde"
+      ],
+      "failedSources": [
         "Distretto Turistico dei Laghi – Tones Teatro Natura"
       ],
-      "failedSources": [],
       "oldestEventDate": null,
       "newestEventDate": null,
       "largestProgrammeShare": 0,
