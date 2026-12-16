@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:38:12.852020+01:00",
+  "generatedAt": "2026-12-16T02:10:59.401772+01:00",
   "areas": {
     "parabiago": {
       "totalFutureDateRecords": 55,
@@ -8,7 +8,6 @@
         "Assago",
         "Legnano",
         "Mantegazza",
-        "Milan da",
         "Milano",
         "Rho"
       ],
@@ -28,13 +27,13 @@
         "official"
       ],
       "acceptedRecordsBySource": {
-        "Cheventi Milano": 7,
+        "Cheventi Milano": 6,
         "Cheventi Rho": 0,
         "LegnanoNews": 1,
         "Comune di Rho": 44,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
-        "VareseNews – JAZZaltro": 3,
+        "VareseNews – JAZZaltro": 4,
         "Comune di Busto Arsizio – BA Estate": 0,
         "Comune di Busto Arsizio – BA Estate PDF": 0
       },
@@ -50,10 +49,10 @@
       "oldestEventDate": "2026-11-28T01:00:00+01:00",
       "newestEventDate": "2027-03-13T01:00:00+01:00",
       "largestProgrammeShare": 0.018,
-      "eventsExpiringNext7Days": 13,
+      "eventsExpiringNext7Days": 12,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 52,
-        "change": 3
+        "previousCount": 55,
+        "change": 0
       },
       "warnings": []
     },

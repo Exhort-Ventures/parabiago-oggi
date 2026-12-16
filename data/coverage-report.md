@@ -4,7 +4,7 @@
 
 - Records: 55
 - Series: 55
-- Towns: Assago, Legnano, Mantegazza, Milan da, Milano, Rho
+- Towns: Assago, Legnano, Mantegazza, Milano, Rho
 - Warnings: none
 
 ## ossola
