@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:26:17.984942+01:00",
+  "updatedAt": "2026-12-17T12:40:22.642209+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -48,11 +48,11 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 57,
           "recordsParsed": 57,
-          "recordsRejectedByDate": 11,
+          "recordsRejectedByDate": 13,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 46,
+          "acceptedRecords": 44,
           "failureMessage": null
         },
         {
@@ -85,12 +85,12 @@
           "id": "jazzaltro",
           "name": "VareseNews – JAZZaltro",
           "fetchStatus": "ok",
-          "rawRecordsFound": 10,
-          "recordsParsed": 10,
+          "rawRecordsFound": 12,
+          "recordsParsed": 12,
           "recordsRejectedByDate": 6,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
-          "recordsRejectedAsDuplicates": 1,
+          "recordsRejectedAsDuplicates": 3,
           "acceptedRecords": 3,
           "failureMessage": null
         },
@@ -122,10 +122,10 @@
         }
       ],
       "rejections": {
-        "date": 41,
+        "date": 43,
         "location": 0,
         "radius": 0,
-        "duplicate": 2
+        "duplicate": 4
       }
     },
     "ossola": {
@@ -250,19 +250,19 @@
         {
           "id": "tones-natura",
           "name": "Distretto Turistico dei Laghi – Tones Teatro Natura",
-          "fetchStatus": "failed",
-          "rawRecordsFound": 0,
-          "recordsParsed": 0,
-          "recordsRejectedByDate": 0,
+          "fetchStatus": "ok",
+          "rawRecordsFound": 7,
+          "recordsParsed": 7,
+          "recordsRejectedByDate": 7,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
           "acceptedRecords": 0,
-          "failureMessage": "HTTPSConnectionPool(host='www.distrettolaghi.it', port=443): Max retries exceeded with url: /it/eventi/crevoladossola-fraz-oira-tones-teatro-natura-2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.distretto"
+          "failureMessage": null
         }
       ],
       "rejections": {
-        "date": 10,
+        "date": 17,
         "location": 0,
         "radius": 0,
         "duplicate": 0
