@@ -2,9 +2,9 @@
 
 ## parabiago
 
-- Records: 55
-- Series: 55
-- Towns: Assago, Legnano, Mantegazza, Milano, Rho
+- Records: 54
+- Series: 54
+- Towns: Assago, Cusano Milanino, Legnano, Mantegazza, Milano, Rho
 - Warnings: none
 
 ## ossola
