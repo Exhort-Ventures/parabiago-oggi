@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:12:41.128437+01:00",
+  "updatedAt": "2026-12-18T12:17:59.803216+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -9,11 +9,11 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 10,
           "recordsParsed": 10,
-          "recordsRejectedByDate": 3,
+          "recordsRejectedByDate": 2,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 1,
-          "acceptedRecords": 6,
+          "acceptedRecords": 7,
           "failureMessage": null
         },
         {
@@ -46,13 +46,13 @@
           "id": "rho",
           "name": "Comune di Rho",
           "fetchStatus": "ok",
-          "rawRecordsFound": 57,
-          "recordsParsed": 57,
+          "rawRecordsFound": 55,
+          "recordsParsed": 55,
           "recordsRejectedByDate": 13,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 44,
+          "acceptedRecords": 42,
           "failureMessage": null
         },
         {
@@ -85,13 +85,13 @@
           "id": "jazzaltro",
           "name": "VareseNews – JAZZaltro",
           "fetchStatus": "ok",
-          "rawRecordsFound": 12,
-          "recordsParsed": 12,
-          "recordsRejectedByDate": 6,
+          "rawRecordsFound": 10,
+          "recordsParsed": 10,
+          "recordsRejectedByDate": 5,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 3,
-          "acceptedRecords": 3,
+          "acceptedRecords": 2,
           "failureMessage": null
         },
         {
@@ -122,7 +122,7 @@
         }
       ],
       "rejections": {
-        "date": 43,
+        "date": 41,
         "location": 0,
         "radius": 0,
         "duplicate": 4
