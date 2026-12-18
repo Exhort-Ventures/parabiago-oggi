@@ -9,7 +9,7 @@
     "horizonDays": 90,
     "defaultLanguage": "it"
   },
-  "updatedAt": "2026-12-18T12:17:59.803216+01:00",
+  "updatedAt": "2026-12-18T22:08:36.283000+01:00",
   "eventCount": 0,
   "events": [],
   "sourceHealth": [
@@ -133,19 +133,19 @@
     {
       "id": "tones-natura",
       "name": "Distretto Turistico dei Laghi – Tones Teatro Natura",
-      "fetchStatus": "ok",
-      "rawRecordsFound": 7,
-      "recordsParsed": 7,
-      "recordsRejectedByDate": 7,
+      "fetchStatus": "failed",
+      "rawRecordsFound": 0,
+      "recordsParsed": 0,
+      "recordsRejectedByDate": 0,
       "recordsRejectedByLocation": 0,
       "recordsRejectedByRadius": 0,
       "recordsRejectedAsDuplicates": 0,
       "acceptedRecords": 0,
-      "failureMessage": null
+      "failureMessage": "HTTPSConnectionPool(host='www.distrettolaghi.it', port=443): Max retries exceeded with url: /it/eventi/crevoladossola-fraz-oira-tones-teatro-natura-2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.distretto"
     }
   ],
   "rejections": {
-    "date": 17,
+    "date": 10,
     "location": 0,
     "radius": 0,
     "duplicate": 0
@@ -300,111 +300,6 @@
         8.319
       ],
       "distanceKm": 3.5
-    },
-    {
-      "source": "Distretto Turistico dei Laghi – Tones Teatro Natura",
-      "title": "CREVOLADOSSOLA fraz. Oira - Tones Teatro Natura 2026",
-      "parsedDate": "2026-09-06T00:00:00+02:00",
-      "parsedTown": "Oira",
-      "area": "ossola",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/ossola.json",
-      "coordinates": [
-        46.155,
-        8.302
-      ],
-      "distanceKm": 8.5
-    },
-    {
-      "source": "Distretto Turistico dei Laghi – Tones Teatro Natura",
-      "title": "CREVOLADOSSOLA fraz. Oira - Tones Teatro Natura 2026",
-      "parsedDate": "2026-06-26T00:00:00+02:00",
-      "parsedTown": "Oira",
-      "area": "ossola",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/ossola.json",
-      "coordinates": [
-        46.155,
-        8.302
-      ],
-      "distanceKm": 8.5
-    },
-    {
-      "source": "Distretto Turistico dei Laghi – Tones Teatro Natura",
-      "title": "CREVOLADOSSOLA fraz. Oira - Tones Teatro Natura 2026",
-      "parsedDate": "2026-07-04T00:00:00+02:00",
-      "parsedTown": "Oira",
-      "area": "ossola",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/ossola.json",
-      "coordinates": [
-        46.155,
-        8.302
-      ],
-      "distanceKm": 8.5
-    },
-    {
-      "source": "Distretto Turistico dei Laghi – Tones Teatro Natura",
-      "title": "CREVOLADOSSOLA fraz. Oira - Tones Teatro Natura 2026",
-      "parsedDate": "2026-07-16T00:00:00+02:00",
-      "parsedTown": "Oira",
-      "area": "ossola",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/ossola.json",
-      "coordinates": [
-        46.155,
-        8.302
-      ],
-      "distanceKm": 8.5
-    },
-    {
-      "source": "Distretto Turistico dei Laghi – Tones Teatro Natura",
-      "title": "CREVOLADOSSOLA fraz. Oira - Tones Teatro Natura 2026",
-      "parsedDate": "2026-07-24T00:00:00+02:00",
-      "parsedTown": "Oira",
-      "area": "ossola",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/ossola.json",
-      "coordinates": [
-        46.155,
-        8.302
-      ],
-      "distanceKm": 8.5
-    },
-    {
-      "source": "Distretto Turistico dei Laghi – Tones Teatro Natura",
-      "title": "CREVOLADOSSOLA fraz. Oira - Tones Teatro Natura 2026",
-      "parsedDate": "2026-08-01T00:00:00+02:00",
-      "parsedTown": "Oira",
-      "area": "ossola",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/ossola.json",
-      "coordinates": [
-        46.155,
-        8.302
-      ],
-      "distanceKm": 8.5
-    },
-    {
-      "source": "Distretto Turistico dei Laghi – Tones Teatro Natura",
-      "title": "CREVOLADOSSOLA fraz. Oira - Tones Teatro Natura 2026",
-      "parsedDate": "2026-09-05T00:00:00+02:00",
-      "parsedTown": "Oira",
-      "area": "ossola",
-      "terminalState": "OUTSIDE_DATE_WINDOW",
-      "finalEventId": null,
-      "outputFile": "/home/runner/work/parabiago-oggi/parabiago-oggi/data/areas/ossola.json",
-      "coordinates": [
-        46.155,
-        8.302
-      ],
-      "distanceKm": 8.5
     }
   ]
 }

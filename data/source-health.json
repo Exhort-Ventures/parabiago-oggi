@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:17:59.803216+01:00",
+  "updatedAt": "2026-12-18T22:08:36.283000+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -9,10 +9,10 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 10,
           "recordsParsed": 10,
-          "recordsRejectedByDate": 2,
+          "recordsRejectedByDate": 3,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
-          "recordsRejectedAsDuplicates": 1,
+          "recordsRejectedAsDuplicates": 0,
           "acceptedRecords": 7,
           "failureMessage": null
         },
@@ -122,10 +122,10 @@
         }
       ],
       "rejections": {
-        "date": 41,
+        "date": 42,
         "location": 0,
         "radius": 0,
-        "duplicate": 4
+        "duplicate": 3
       }
     },
     "ossola": {
@@ -250,19 +250,19 @@
         {
           "id": "tones-natura",
           "name": "Distretto Turistico dei Laghi – Tones Teatro Natura",
-          "fetchStatus": "ok",
-          "rawRecordsFound": 7,
-          "recordsParsed": 7,
-          "recordsRejectedByDate": 7,
+          "fetchStatus": "failed",
+          "rawRecordsFound": 0,
+          "recordsParsed": 0,
+          "recordsRejectedByDate": 0,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
           "acceptedRecords": 0,
-          "failureMessage": null
+          "failureMessage": "HTTPSConnectionPool(host='www.distrettolaghi.it', port=443): Max retries exceeded with url: /it/eventi/crevoladossola-fraz-oira-tones-teatro-natura-2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.distretto"
         }
       ],
       "rejections": {
-        "date": 17,
+        "date": 10,
         "location": 0,
         "radius": 0,
         "duplicate": 0

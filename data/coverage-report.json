@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:17:59.803216+01:00",
+  "generatedAt": "2026-12-18T22:08:36.283000+01:00",
   "areas": {
     "parabiago": {
       "totalFutureDateRecords": 52,
@@ -16,6 +16,7 @@
         "cinema",
         "culture",
         "festivals",
+        "food",
         "music",
         "nightlife",
         "other",
@@ -52,8 +53,8 @@
       "largestProgrammeShare": 0.019,
       "eventsExpiringNext7Days": 11,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 54,
-        "change": -2
+        "previousCount": 52,
+        "change": 0
       },
       "warnings": []
     },
@@ -84,10 +85,11 @@
         "Formazza Country Festival",
         "Festorum VCO",
         "Comune di Crodo",
-        "Festorum VCO – Festa delle Bionde",
+        "Festorum VCO – Festa delle Bionde"
+      ],
+      "failedSources": [
         "Distretto Turistico dei Laghi – Tones Teatro Natura"
       ],
-      "failedSources": [],
       "oldestEventDate": null,
       "newestEventDate": null,
       "largestProgrammeShare": 0,
