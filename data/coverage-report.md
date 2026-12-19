@@ -2,8 +2,8 @@
 
 ## parabiago
 
-- Records: 52
-- Series: 52
+- Records: 46
+- Series: 46
 - Towns: Assago, Cusano Milanino, Legnano, Mantegazza, Milano, Rho
 - Warnings: none
 
