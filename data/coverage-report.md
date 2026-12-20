@@ -2,9 +2,9 @@
 
 ## parabiago
 
-- Records: 38
-- Series: 38
-- Towns: Mantegazza, Milano, Rho
+- Records: 35
+- Series: 35
+- Towns: Rho
 - Warnings: none
 
 ## ossola
