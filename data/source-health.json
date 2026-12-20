@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:15:37.534814+01:00",
+  "updatedAt": "2026-12-20T11:49:55.260077+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -9,11 +9,11 @@
           "fetchStatus": "ok",
           "rawRecordsFound": 10,
           "recordsParsed": 10,
-          "recordsRejectedByDate": 4,
+          "recordsRejectedByDate": 7,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 6,
+          "acceptedRecords": 3,
           "failureMessage": null
         },
         {
@@ -46,13 +46,13 @@
           "id": "rho",
           "name": "Comune di Rho",
           "fetchStatus": "ok",
-          "rawRecordsFound": 53,
-          "recordsParsed": 53,
-          "recordsRejectedByDate": 16,
+          "rawRecordsFound": 48,
+          "recordsParsed": 48,
+          "recordsRejectedByDate": 13,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 37,
+          "acceptedRecords": 35,
           "failureMessage": null
         },
         {
@@ -85,13 +85,13 @@
           "id": "jazzaltro",
           "name": "VareseNews – JAZZaltro",
           "fetchStatus": "ok",
-          "rawRecordsFound": 9,
-          "recordsParsed": 9,
-          "recordsRejectedByDate": 7,
+          "rawRecordsFound": 6,
+          "recordsParsed": 6,
+          "recordsRejectedByDate": 6,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
-          "recordsRejectedAsDuplicates": 1,
-          "acceptedRecords": 1,
+          "recordsRejectedAsDuplicates": 0,
+          "acceptedRecords": 0,
           "failureMessage": null
         },
         {
@@ -122,10 +122,10 @@
         }
       ],
       "rejections": {
-        "date": 48,
+        "date": 47,
         "location": 0,
         "radius": 0,
-        "duplicate": 1
+        "duplicate": 0
       }
     },
     "ossola": {

@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-19T21:15:37.534814+01:00",
+  "generatedAt": "2026-12-20T11:49:55.260077+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 44,
-      "distinctEventSeries": 44,
+      "totalFutureDateRecords": 38,
+      "distinctEventSeries": 38,
       "representedTowns": [
-        "Legnano",
         "Mantegazza",
         "Milano",
         "Rho"
@@ -14,7 +13,6 @@
         "cinema",
         "culture",
         "festivals",
-        "food",
         "music",
         "nightlife",
         "other",
@@ -23,17 +21,16 @@
       ],
       "representedSourceFamilies": [
         "aggregator",
-        "local_media",
         "official"
       ],
       "acceptedRecordsBySource": {
-        "Cheventi Milano": 6,
+        "Cheventi Milano": 3,
         "Cheventi Rho": 0,
         "LegnanoNews": 0,
-        "Comune di Rho": 37,
+        "Comune di Rho": 35,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
-        "VareseNews – JAZZaltro": 1,
+        "VareseNews – JAZZaltro": 0,
         "Comune di Busto Arsizio – BA Estate": 0,
         "Comune di Busto Arsizio – BA Estate PDF": 0
       },
@@ -42,6 +39,7 @@
         "LegnanoNews",
         "Comune di Rho programma",
         "LegnanoNews – La Bella Estate",
+        "VareseNews – JAZZaltro",
         "Comune di Busto Arsizio – BA Estate"
       ],
       "failedSources": [
@@ -49,11 +47,11 @@
       ],
       "oldestEventDate": "2026-11-28T01:00:00+01:00",
       "newestEventDate": "2027-03-13T01:00:00+01:00",
-      "largestProgrammeShare": 0.023,
-      "eventsExpiringNext7Days": 6,
+      "largestProgrammeShare": 0.026,
+      "eventsExpiringNext7Days": 5,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 46,
-        "change": -2
+        "previousCount": 44,
+        "change": -6
       },
       "warnings": []
     },
