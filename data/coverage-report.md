@@ -4,7 +4,7 @@
 
 - Records: 37
 - Series: 37
-- Towns: Legnano, Milano, Milano da, Rho, Sesto San Giovanni
+- Towns: Cologno Monzese da, Legnano, Milano, Milano da, Rho, Sesto San Giovanni
 - Warnings: none
 
 ## ossola

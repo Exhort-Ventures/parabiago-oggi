@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-21T13:58:21.454127+01:00",
+  "generatedAt": "2026-12-22T00:33:52.912708+01:00",
   "areas": {
     "parabiago": {
       "totalFutureDateRecords": 37,
       "distinctEventSeries": 37,
       "representedTowns": [
+        "Cologno Monzese da",
         "Legnano",
         "Milano",
         "Milano da",
@@ -52,8 +53,8 @@
       "largestProgrammeShare": 0.027,
       "eventsExpiringNext7Days": 2,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 35,
-        "change": 2
+        "previousCount": 37,
+        "change": 0
       },
       "warnings": []
     },
@@ -84,11 +85,10 @@
         "Formazza Country Festival",
         "Festorum VCO",
         "Comune di Crodo",
-        "Festorum VCO – Festa delle Bionde"
-      ],
-      "failedSources": [
+        "Festorum VCO – Festa delle Bionde",
         "Distretto Turistico dei Laghi – Tones Teatro Natura"
       ],
+      "failedSources": [],
       "oldestEventDate": null,
       "newestEventDate": null,
       "largestProgrammeShare": 0,
