@@ -1,13 +1,12 @@
 {
-  "generatedAt": "2026-12-22T13:41:39.968601+01:00",
+  "generatedAt": "2026-12-22T22:57:10.299970+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 45,
-      "distinctEventSeries": 45,
+      "totalFutureDateRecords": 44,
+      "distinctEventSeries": 44,
       "representedTowns": [
         "Cologno Monzese da",
         "Legnano",
-        "Milano",
         "Milano da",
         "Rho",
         "Sesto San Giovanni"
@@ -29,7 +28,7 @@
         "official"
       ],
       "acceptedRecordsBySource": {
-        "Cheventi Milano": 4,
+        "Cheventi Milano": 3,
         "Cheventi Rho": 0,
         "LegnanoNews": 1,
         "Comune di Rho": 39,
@@ -50,11 +49,11 @@
       ],
       "oldestEventDate": "2026-11-28T01:00:00+01:00",
       "newestEventDate": "2027-03-13T01:00:00+01:00",
-      "largestProgrammeShare": 0.022,
+      "largestProgrammeShare": 0.023,
       "eventsExpiringNext7Days": 4,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 37,
-        "change": 8
+        "previousCount": 45,
+        "change": -1
       },
       "warnings": []
     },
