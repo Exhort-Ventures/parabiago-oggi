@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T13:18:23.629504+01:00",
+  "generatedAt": "2026-12-23T22:55:49.783341+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 43,
-      "distinctEventSeries": 43,
+      "totalFutureDateRecords": 44,
+      "distinctEventSeries": 44,
       "representedTowns": [
         "Cologno Monzese da",
         "Legnano",
@@ -34,7 +34,7 @@
         "Comune di Rho": 38,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
-        "VareseNews – JAZZaltro": 1,
+        "VareseNews – JAZZaltro": 2,
         "Comune di Busto Arsizio – BA Estate": 0,
         "Comune di Busto Arsizio – BA Estate PDF": 0
       },
@@ -52,8 +52,8 @@
       "largestProgrammeShare": 0.023,
       "eventsExpiringNext7Days": 3,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 44,
-        "change": -1
+        "previousCount": 43,
+        "change": 1
       },
       "warnings": []
     },

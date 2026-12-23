@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:18:23.629504+01:00",
+  "updatedAt": "2026-12-23T22:55:49.783341+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -85,13 +85,13 @@
           "id": "jazzaltro",
           "name": "VareseNews – JAZZaltro",
           "fetchStatus": "ok",
-          "rawRecordsFound": 6,
-          "recordsParsed": 6,
+          "rawRecordsFound": 7,
+          "recordsParsed": 7,
           "recordsRejectedByDate": 5,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
-          "acceptedRecords": 1,
+          "acceptedRecords": 2,
           "failureMessage": null
         },
         {
