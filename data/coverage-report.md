@@ -2,8 +2,8 @@
 
 ## parabiago
 
-- Records: 44
-- Series: 44
+- Records: 45
+- Series: 45
 - Towns: Cologno Monzese da, Legnano, Milano da, Rho, Sesto San Giovanni
 - Warnings: none
 
