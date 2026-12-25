@@ -2,8 +2,8 @@
 
 ## parabiago
 
-- Records: 48
-- Series: 48
+- Records: 50
+- Series: 50
 - Towns: Legnano, Milano, Milano da, Rho, Sesto San Giovanni
 - Warnings: none
 
