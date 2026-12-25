@@ -2,9 +2,9 @@
 
 ## parabiago
 
-- Records: 50
-- Series: 50
-- Towns: Legnano, Milano, Milano da, Rho, Sesto San Giovanni
+- Records: 46
+- Series: 46
+- Towns: Legnano, Milano, Milano da, Rho
 - Warnings: none
 
 ## ossola
