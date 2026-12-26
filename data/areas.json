@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:57:02.971944+01:00",
+  "updatedAt": "2026-12-26T12:40:39.790603+01:00",
   "areas": [
     {
       "id": "parabiago",
@@ -10,8 +10,8 @@
       "radiusKm": 45,
       "horizonDays": 90,
       "defaultLanguage": "it",
-      "eventCount": 46,
-      "updatedAt": "2026-12-25T22:57:02.971944+01:00"
+      "eventCount": 51,
+      "updatedAt": "2026-12-26T12:40:39.790603+01:00"
     },
     {
       "id": "ossola",
@@ -23,7 +23,7 @@
       "horizonDays": 90,
       "defaultLanguage": "it",
       "eventCount": 0,
-      "updatedAt": "2026-12-25T22:57:02.971944+01:00"
+      "updatedAt": "2026-12-26T12:40:39.790603+01:00"
     }
   ]
 }

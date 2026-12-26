@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-25T22:57:02.971944+01:00",
+  "generatedAt": "2026-12-26T12:40:39.790603+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 46,
-      "distinctEventSeries": 46,
+      "totalFutureDateRecords": 51,
+      "distinctEventSeries": 51,
       "representedTowns": [
+        "Cologno Monzese da",
         "Legnano",
         "Milano",
         "Milano da",
@@ -27,9 +28,9 @@
         "official"
       ],
       "acceptedRecordsBySource": {
-        "Cheventi Milano": 2,
+        "Cheventi Milano": 3,
         "Cheventi Rho": 0,
-        "LegnanoNews": 2,
+        "LegnanoNews": 6,
         "Comune di Rho": 40,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
@@ -48,11 +49,11 @@
       ],
       "oldestEventDate": "2026-11-28T01:00:00+01:00",
       "newestEventDate": "2027-03-13T01:00:00+01:00",
-      "largestProgrammeShare": 0.022,
-      "eventsExpiringNext7Days": 4,
+      "largestProgrammeShare": 0.02,
+      "eventsExpiringNext7Days": 8,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 50,
-        "change": -4
+        "previousCount": 46,
+        "change": 5
       },
       "warnings": []
     },
