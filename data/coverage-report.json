@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-27T12:47:43.334655+01:00",
+  "generatedAt": "2026-12-27T22:27:00.306486+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 48,
-      "distinctEventSeries": 48,
+      "totalFutureDateRecords": 45,
+      "distinctEventSeries": 45,
       "representedTowns": [
         "Legnano",
-        "Milano",
         "Rho"
       ],
       "representedCategories": [
@@ -21,12 +20,11 @@
         "workshops"
       ],
       "representedSourceFamilies": [
-        "aggregator",
         "local_media",
         "official"
       ],
       "acceptedRecordsBySource": {
-        "Cheventi Milano": 3,
+        "Cheventi Milano": 0,
         "Cheventi Rho": 0,
         "LegnanoNews": 3,
         "Comune di Rho": 41,
@@ -37,6 +35,7 @@
         "Comune di Busto Arsizio – BA Estate PDF": 0
       },
       "zeroResultSources": [
+        "Cheventi Milano",
         "Cheventi Rho",
         "Comune di Rho programma",
         "LegnanoNews – La Bella Estate",
@@ -47,11 +46,11 @@
       ],
       "oldestEventDate": "2026-11-28T01:00:00+01:00",
       "newestEventDate": "2027-03-27T01:00:00+01:00",
-      "largestProgrammeShare": 0.021,
+      "largestProgrammeShare": 0.022,
       "eventsExpiringNext7Days": 6,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 46,
-        "change": 2
+        "previousCount": 48,
+        "change": -3
       },
       "warnings": []
     },
@@ -82,10 +81,11 @@
         "Formazza Country Festival",
         "Festorum VCO",
         "Comune di Crodo",
-        "Festorum VCO – Festa delle Bionde",
+        "Festorum VCO – Festa delle Bionde"
+      ],
+      "failedSources": [
         "Distretto Turistico dei Laghi – Tones Teatro Natura"
       ],
-      "failedSources": [],
       "oldestEventDate": null,
       "newestEventDate": null,
       "largestProgrammeShare": 0,
