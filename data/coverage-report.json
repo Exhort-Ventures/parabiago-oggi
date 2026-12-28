@@ -1,11 +1,13 @@
 {
-  "generatedAt": "2026-12-27T22:27:00.306486+01:00",
+  "generatedAt": "2026-12-28T15:16:20.315312+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 45,
-      "distinctEventSeries": 45,
+      "totalFutureDateRecords": 47,
+      "distinctEventSeries": 47,
       "representedTowns": [
         "Legnano",
+        "Milano",
+        "Paderno Dugnano",
         "Rho"
       ],
       "representedCategories": [
@@ -20,25 +22,26 @@
         "workshops"
       ],
       "representedSourceFamilies": [
+        "aggregator",
         "local_media",
         "official"
       ],
       "acceptedRecordsBySource": {
-        "Cheventi Milano": 0,
+        "Cheventi Milano": 3,
         "Cheventi Rho": 0,
-        "LegnanoNews": 3,
-        "Comune di Rho": 41,
+        "LegnanoNews": 1,
+        "Comune di Rho": 43,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
-        "VareseNews – JAZZaltro": 1,
+        "VareseNews – JAZZaltro": 0,
         "Comune di Busto Arsizio – BA Estate": 0,
         "Comune di Busto Arsizio – BA Estate PDF": 0
       },
       "zeroResultSources": [
-        "Cheventi Milano",
         "Cheventi Rho",
         "Comune di Rho programma",
         "LegnanoNews – La Bella Estate",
+        "VareseNews – JAZZaltro",
         "Comune di Busto Arsizio – BA Estate"
       ],
       "failedSources": [
@@ -46,11 +49,11 @@
       ],
       "oldestEventDate": "2026-11-28T01:00:00+01:00",
       "newestEventDate": "2027-03-27T01:00:00+01:00",
-      "largestProgrammeShare": 0.022,
-      "eventsExpiringNext7Days": 6,
+      "largestProgrammeShare": 0.021,
+      "eventsExpiringNext7Days": 4,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 48,
-        "change": -3
+        "previousCount": 45,
+        "change": 2
       },
       "warnings": []
     },
@@ -81,11 +84,10 @@
         "Formazza Country Festival",
         "Festorum VCO",
         "Comune di Crodo",
-        "Festorum VCO – Festa delle Bionde"
-      ],
-      "failedSources": [
+        "Festorum VCO – Festa delle Bionde",
         "Distretto Turistico dei Laghi – Tones Teatro Natura"
       ],
+      "failedSources": [],
       "oldestEventDate": null,
       "newestEventDate": null,
       "largestProgrammeShare": 0,
