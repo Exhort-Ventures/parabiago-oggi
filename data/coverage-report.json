@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:31:05.463504+01:00",
+  "generatedAt": "2026-12-29T23:42:25.366859+01:00",
   "areas": {
     "parabiago": {
       "totalFutureDateRecords": 46,
@@ -29,19 +29,19 @@
       "acceptedRecordsBySource": {
         "Cheventi Milano": 3,
         "Cheventi Rho": 0,
-        "LegnanoNews": 1,
+        "LegnanoNews": 0,
         "Comune di Rho": 42,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
-        "VareseNews – JAZZaltro": 0,
+        "VareseNews – JAZZaltro": 1,
         "Comune di Busto Arsizio – BA Estate": 0,
         "Comune di Busto Arsizio – BA Estate PDF": 0
       },
       "zeroResultSources": [
         "Cheventi Rho",
+        "LegnanoNews",
         "Comune di Rho programma",
         "LegnanoNews – La Bella Estate",
-        "VareseNews – JAZZaltro",
         "Comune di Busto Arsizio – BA Estate"
       ],
       "failedSources": [
