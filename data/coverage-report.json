@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T15:16:20.315312+01:00",
+  "generatedAt": "2026-12-29T02:05:23.217251+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 47,
-      "distinctEventSeries": 47,
+      "totalFutureDateRecords": 46,
+      "distinctEventSeries": 46,
       "representedTowns": [
         "Legnano",
         "Milano",
@@ -30,7 +30,7 @@
         "Cheventi Milano": 3,
         "Cheventi Rho": 0,
         "LegnanoNews": 1,
-        "Comune di Rho": 43,
+        "Comune di Rho": 42,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
         "VareseNews – JAZZaltro": 0,
@@ -49,11 +49,11 @@
       ],
       "oldestEventDate": "2026-11-28T01:00:00+01:00",
       "newestEventDate": "2027-03-27T01:00:00+01:00",
-      "largestProgrammeShare": 0.021,
-      "eventsExpiringNext7Days": 4,
+      "largestProgrammeShare": 0.022,
+      "eventsExpiringNext7Days": 3,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 45,
-        "change": 2
+        "previousCount": 47,
+        "change": -1
       },
       "warnings": []
     },
