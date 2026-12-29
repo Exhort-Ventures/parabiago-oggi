@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:05:23.217251+01:00",
+  "generatedAt": "2026-12-29T14:31:05.463504+01:00",
   "areas": {
     "parabiago": {
       "totalFutureDateRecords": 46,
@@ -52,8 +52,8 @@
       "largestProgrammeShare": 0.022,
       "eventsExpiringNext7Days": 3,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 47,
-        "change": -1
+        "previousCount": 46,
+        "change": 0
       },
       "warnings": []
     },
