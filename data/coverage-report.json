@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-31T14:05:48.683382+01:00",
+  "generatedAt": "2026-12-31T23:39:57.078204+01:00",
   "areas": {
     "parabiago": {
-      "totalFutureDateRecords": 43,
-      "distinctEventSeries": 43,
+      "totalFutureDateRecords": 44,
+      "distinctEventSeries": 44,
       "representedTowns": [
+        "Legnano",
         "Milano",
         "Paderno Dugnano",
         "Rho"
@@ -22,12 +23,13 @@
       ],
       "representedSourceFamilies": [
         "aggregator",
+        "local_media",
         "official"
       ],
       "acceptedRecordsBySource": {
         "Cheventi Milano": 3,
         "Cheventi Rho": 0,
-        "LegnanoNews": 0,
+        "LegnanoNews": 1,
         "Comune di Rho": 40,
         "Comune di Rho programma": 0,
         "LegnanoNews – La Bella Estate": 0,
@@ -37,7 +39,6 @@
       },
       "zeroResultSources": [
         "Cheventi Rho",
-        "LegnanoNews",
         "Comune di Rho programma",
         "LegnanoNews – La Bella Estate",
         "VareseNews – JAZZaltro",
@@ -51,8 +52,8 @@
       "largestProgrammeShare": 0.023,
       "eventsExpiringNext7Days": 8,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 47,
-        "change": -4
+        "previousCount": 43,
+        "change": 1
       },
       "warnings": []
     },
@@ -83,10 +84,11 @@
         "Formazza Country Festival",
         "Festorum VCO",
         "Comune di Crodo",
-        "Festorum VCO – Festa delle Bionde",
+        "Festorum VCO – Festa delle Bionde"
+      ],
+      "failedSources": [
         "Distretto Turistico dei Laghi – Tones Teatro Natura"
       ],
-      "failedSources": [],
       "oldestEventDate": null,
       "newestEventDate": null,
       "largestProgrammeShare": 0,
