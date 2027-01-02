@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:45:18.197109+01:00",
+  "generatedAt": "2027-01-02T13:14:09.702401+01:00",
   "areas": {
     "parabiago": {
       "totalFutureDateRecords": 45,
@@ -51,8 +51,8 @@
       "largestProgrammeShare": 0.022,
       "eventsExpiringNext7Days": 8,
       "comparisonWithPreviousSuccessfulRefresh": {
-        "previousCount": 46,
-        "change": -1
+        "previousCount": 45,
+        "change": 0
       },
       "warnings": []
     },

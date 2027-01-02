@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:45:18.197109+01:00",
+  "updatedAt": "2027-01-02T13:14:09.702401+01:00",
   "areas": {
     "parabiago": {
       "sources": [
@@ -33,9 +33,9 @@
           "id": "legnanonews",
           "name": "LegnanoNews",
           "fetchStatus": "ok",
-          "rawRecordsFound": 2,
-          "recordsParsed": 2,
-          "recordsRejectedByDate": 2,
+          "rawRecordsFound": 1,
+          "recordsParsed": 1,
+          "recordsRejectedByDate": 1,
           "recordsRejectedByLocation": 0,
           "recordsRejectedByRadius": 0,
           "recordsRejectedAsDuplicates": 0,
@@ -122,7 +122,7 @@
         }
       ],
       "rejections": {
-        "date": 43,
+        "date": 42,
         "location": 0,
         "radius": 0,
         "duplicate": 0
